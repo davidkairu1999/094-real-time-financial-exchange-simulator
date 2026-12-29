@@ -18,7 +18,7 @@ Unit tests check invalid commands, ordering, capacity, retries and a 400-order s
 
 The full quality runner passed Ruff lint and format, pytest, dependency consistency, hash-locked dependency audit, source/wheel builds, and a clean installed-wheel real runtime demonstration.
 
-- Tests: 33 collected, 0 failures, 0 errors, 0 skipped.
+- Tests: 39 collected, 0 failures, 0 errors, 0 skipped.
 - Statements: 252/281 (89.68%).
 - Branches: 53/62 (85.48%).
 - Combined coverage: 88.92%.

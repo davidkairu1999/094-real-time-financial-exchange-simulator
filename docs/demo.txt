@@ -3,7 +3,7 @@
   "python": "3.12.2",
   "platform": "macOS-26.7.4-arm64-arm-64bit",
   "runtime_kind": "Two sequential IPv4 loopback server processes and a live HTTP/SSE client",
-  "observed_seconds": 0.981183,
+  "observed_seconds": 1.048905,
   "checks": {
     "live_subscription_before_mutations": true,
     "noncrossing": true,
@@ -22,17 +22,17 @@
     "second_server_reaped": true
   },
   "evidence": {
-    "client_pid": 49685,
+    "client_pid": 64160,
     "server_pids": [
-      49686,
-      49687
+      64161,
+      64163
     ],
     "streamed_events": 12,
-    "subscription_workload_seconds": 0.005868874955922365,
+    "subscription_workload_seconds": 0.006498875096440315,
     "fills": [
       {
         "sequence": 10,
-        "epoch": "52ea7dd42d684dfc9a32f6966a29d240",
+        "epoch": "8b05080dda2c45ba8bcc80ae334f3677",
         "event": "trade",
         "maker": 2,
         "taker": 5,
@@ -43,7 +43,7 @@
       },
       {
         "sequence": 11,
-        "epoch": "52ea7dd42d684dfc9a32f6966a29d240",
+        "epoch": "8b05080dda2c45ba8bcc80ae334f3677",
         "event": "trade",
         "maker": 3,
         "taker": 5,
@@ -56,7 +56,7 @@
     "concurrent_clients": 6,
     "final_book": {
       "instrument": "KITE",
-      "epoch": "52ea7dd42d684dfc9a32f6966a29d240",
+      "epoch": "8b05080dda2c45ba8bcc80ae334f3677",
       "sequence": 24,
       "bids": [
         {
@@ -74,12 +74,12 @@
       ],
       "asks": [],
       "trade_count": 7,
-      "pid": 49686
+      "pid": 64161
     },
     "observed_trades": [
       {
         "sequence": 10,
-        "epoch": "52ea7dd42d684dfc9a32f6966a29d240",
+        "epoch": "8b05080dda2c45ba8bcc80ae334f3677",
         "event": "trade",
         "maker": 2,
         "taker": 5,
@@ -90,7 +90,7 @@
       },
       {
         "sequence": 11,
-        "epoch": "52ea7dd42d684dfc9a32f6966a29d240",
+        "epoch": "8b05080dda2c45ba8bcc80ae334f3677",
         "event": "trade",
         "maker": 3,
         "taker": 5,
@@ -101,7 +101,7 @@
       },
       {
         "sequence": 14,
-        "epoch": "52ea7dd42d684dfc9a32f6966a29d240",
+        "epoch": "8b05080dda2c45ba8bcc80ae334f3677",
         "event": "trade",
         "maker": 1,
         "taker": 6,
@@ -112,7 +112,7 @@
       },
       {
         "sequence": 16,
-        "epoch": "52ea7dd42d684dfc9a32f6966a29d240",
+        "epoch": "8b05080dda2c45ba8bcc80ae334f3677",
         "event": "trade",
         "maker": 1,
         "taker": 7,
@@ -123,7 +123,7 @@
       },
       {
         "sequence": 18,
-        "epoch": "52ea7dd42d684dfc9a32f6966a29d240",
+        "epoch": "8b05080dda2c45ba8bcc80ae334f3677",
         "event": "trade",
         "maker": 1,
         "taker": 8,
@@ -134,7 +134,7 @@
       },
       {
         "sequence": 20,
-        "epoch": "52ea7dd42d684dfc9a32f6966a29d240",
+        "epoch": "8b05080dda2c45ba8bcc80ae334f3677",
         "event": "trade",
         "maker": 1,
         "taker": 9,
@@ -145,7 +145,7 @@
       },
       {
         "sequence": 22,
-        "epoch": "52ea7dd42d684dfc9a32f6966a29d240",
+        "epoch": "8b05080dda2c45ba8bcc80ae334f3677",
         "event": "trade",
         "maker": 1,
         "taker": 10,
