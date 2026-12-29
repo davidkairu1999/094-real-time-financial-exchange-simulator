@@ -1,0 +1,159 @@
+{
+  "status": "PASS",
+  "python": "3.12.2",
+  "platform": "macOS-26.7.4-arm64-arm-64bit",
+  "runtime_kind": "Two sequential IPv4 loopback server processes and a live HTTP/SSE client",
+  "observed_seconds": 0.893434,
+  "checks": {
+    "live_subscription_before_mutations": true,
+    "noncrossing": true,
+    "price_time_partial": true,
+    "retry_returns_original": true,
+    "cancel_remainder": true,
+    "sse_sequences_and_trade_bodies": true,
+    "concurrent_quantity_conserved": true,
+    "cursor_continuation": true,
+    "conflicting_command_rejected": true,
+    "restart_rejects_previous_session": true,
+    "children_exited": true
+  },
+  "cleanup": {
+    "first_server_reaped": true,
+    "second_server_reaped": true
+  },
+  "evidence": {
+    "client_pid": 49887,
+    "server_pids": [
+      49888,
+      49891
+    ],
+    "streamed_events": 12,
+    "subscription_workload_seconds": 0.00549712497740984,
+    "fills": [
+      {
+        "sequence": 10,
+        "epoch": "05607fa2eb2f43e8a5545698ebcf69af",
+        "event": "trade",
+        "maker": 2,
+        "taker": 5,
+        "price": 103,
+        "quantity": 2,
+        "maker_remaining": 0,
+        "taker_remaining": 2
+      },
+      {
+        "sequence": 11,
+        "epoch": "05607fa2eb2f43e8a5545698ebcf69af",
+        "event": "trade",
+        "maker": 3,
+        "taker": 5,
+        "price": 103,
+        "quantity": 2,
+        "maker_remaining": 1,
+        "taker_remaining": 0
+      }
+    ],
+    "concurrent_clients": 6,
+    "final_book": {
+      "instrument": "KITE",
+      "epoch": "05607fa2eb2f43e8a5545698ebcf69af",
+      "sequence": 24,
+      "bids": [
+        {
+          "order_id": 11,
+          "side": "buy",
+          "price": 104,
+          "remaining": 1
+        },
+        {
+          "order_id": 4,
+          "side": "buy",
+          "price": 102,
+          "remaining": 4
+        }
+      ],
+      "asks": [],
+      "trade_count": 7,
+      "pid": 49888
+    },
+    "observed_trades": [
+      {
+        "sequence": 10,
+        "epoch": "05607fa2eb2f43e8a5545698ebcf69af",
+        "event": "trade",
+        "maker": 2,
+        "taker": 5,
+        "price": 103,
+        "quantity": 2,
+        "maker_remaining": 0,
+        "taker_remaining": 2
+      },
+      {
+        "sequence": 11,
+        "epoch": "05607fa2eb2f43e8a5545698ebcf69af",
+        "event": "trade",
+        "maker": 3,
+        "taker": 5,
+        "price": 103,
+        "quantity": 2,
+        "maker_remaining": 1,
+        "taker_remaining": 0
+      },
+      {
+        "sequence": 14,
+        "epoch": "05607fa2eb2f43e8a5545698ebcf69af",
+        "event": "trade",
+        "maker": 1,
+        "taker": 6,
+        "price": 104,
+        "quantity": 1,
+        "maker_remaining": 4,
+        "taker_remaining": 0
+      },
+      {
+        "sequence": 16,
+        "epoch": "05607fa2eb2f43e8a5545698ebcf69af",
+        "event": "trade",
+        "maker": 1,
+        "taker": 7,
+        "price": 104,
+        "quantity": 1,
+        "maker_remaining": 3,
+        "taker_remaining": 0
+      },
+      {
+        "sequence": 18,
+        "epoch": "05607fa2eb2f43e8a5545698ebcf69af",
+        "event": "trade",
+        "maker": 1,
+        "taker": 8,
+        "price": 104,
+        "quantity": 1,
+        "maker_remaining": 2,
+        "taker_remaining": 0
+      },
+      {
+        "sequence": 20,
+        "epoch": "05607fa2eb2f43e8a5545698ebcf69af",
+        "event": "trade",
+        "maker": 1,
+        "taker": 9,
+        "price": 104,
+        "quantity": 1,
+        "maker_remaining": 1,
+        "taker_remaining": 0
+      },
+      {
+        "sequence": 22,
+        "epoch": "05607fa2eb2f43e8a5545698ebcf69af",
+        "event": "trade",
+        "maker": 1,
+        "taker": 10,
+        "price": 104,
+        "quantity": 1,
+        "maker_remaining": 0,
+        "taker_remaining": 0
+      }
+    ]
+  }
+}
